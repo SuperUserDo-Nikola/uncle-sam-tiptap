@@ -1,0 +1,9 @@
+export { Editor } from '@tiptap/core';
+export { StarterKit } from '@tiptap/starter-kit';
+export { Link } from '@tiptap/extension-link';
+export { Placeholder } from '@tiptap/extension-placeholder';
+export { CharacterCount } from '@tiptap/extension-character-count';
+export { Table } from '@tiptap/extension-table';
+export { TableRow } from '@tiptap/extension-table-row';
+export { TableCell } from '@tiptap/extension-table-cell';
+export { TableHeader } from '@tiptap/extension-table-header';
